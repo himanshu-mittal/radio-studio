@@ -1,0 +1,19 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>The Missing Drop · Radio Studio</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#0a211c;color:#fff9e8;font:17px/1.55 system-ui}main{width:min(94%,1000px);margin:0 auto;padding:24px 0 80px}header,nav{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:12px}header{font-size:12px;text-transform:uppercase;letter-spacing:.15em}h1{font:normal clamp(38px,7vw,72px)/1.1 Georgia,serif;margin:28px 0 12px}h2{font:normal 29px Georgia,serif;margin:0}p{color:#c2d9cd;margin:8px 0 19px;max-width:73ch}a{color:#c2edbf;text-underline-offset:4px}video{width:100%;aspect-ratio:16/9;border-radius:14px;background:#06150e;display:block}nav{justify-content:flex-start;margin:18px 0 34px;gap:24px;font-size:15px}nav a:first-child{color:#0b281e;text-decoration:none;background:#def2ae;padding:11px 17px;border-radius:24px}details{padding:16px 0;border-top:1px solid #446458}summary{cursor:pointer;font-weight:600}li{margin:14px 0}button{font:inherit;color:#b5edce;background:none;border:0;text-decoration:underline;cursor:pointer;padding:0 10px 0 0}
+</style></head>
+<body><main><header><a href="./">Radio Studio</a><span>Nature &nbsp; / &nbsp; Age 5 &nbsp; / &nbsp; 1 min 33 sec</span></header>
+<h1>The Missing Drop</h1><p>A drop of water disappears from a jungle leaf. Can you work out where it went?</p>
+<video id="film" controls playsinline preload="metadata" poster="water.jpg" src="water.mp4"><track kind="captions" src="water.vtt" srclang="en" label="English"></video>
+<nav><a href="water.mp4" download="The-Missing-Drop.mp4">Download film ↓</a><a href="water.vtt" download>Captions</a><a href="Radio-Studio.zip" download>Studio plugin ↓</a></nav>
+<h2>Try it together</h2><p>Put a drop of water on each of two matching plates. Leave one in the sunshine and one in the shade. Ask which drop will shrink first. Come back later to check.</p>
+<details><summary>Read the story or replay a moment</summary><ol id="beats"></ol><a href="story.json" download>Download the script and source notes</a></details>
+<details id="sources"><summary>IB sources and teaching notes</summary><p>This original lesson uses IB early-years guidance for play and inquiry. The subject guides provide science background for the writer. IB does not prescribe this story for five-year-olds.</p><div id="refs"></div><p>Time passes faster on screen. The cloud droplets are enlarged to show how they join. Water can travel far before falling again. The drop at the end is new.</p></details>
+<script>
+fetch('story.json').then(r=>r.json()).then(s=>{
+for(const ref of s.sources){const a=document.createElement('a'),p=document.createElement('p');a.textContent=ref.title;a.href=ref.url;p.textContent=ref.use;document.querySelector('#refs').append(a,p)}
+s.beats.forEach((b,i)=>{const t=[0,6.33,13.08,24.46,34.83,45.88,55.42,64.21,73.04,81.88][i],li=document.createElement('li'),btn=document.createElement('button');btn.textContent=Math.floor(t/60)+':'+String(Math.floor(t%60)).padStart(2,'0');btn.onclick=()=>{const v=document.querySelector('video');v.currentTime=t;v.play();v.scrollIntoView({block:'center'})};li.append(btn,b.say);document.querySelector('#beats').append(li)})
+})
+if(location.hash==='#sources')document.querySelector('#sources').open=true
+</script></main></body></html>

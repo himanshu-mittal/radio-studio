@@ -1,0 +1,3 @@
+fruit = sphere(1)
+stem = cylinder(0.055,0.43,at=(0,0,1.1))
+leaf = sphere(0.23,at=(0.22,0,1.16))

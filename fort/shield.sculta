@@ -1,0 +1,2 @@
+rim = torus(0.353,0.013)
+boss = sphere(0.036)

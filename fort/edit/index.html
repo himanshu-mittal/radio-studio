@@ -1,0 +1,22 @@
+<!doctype html><html><head><meta charset="utf-8"><script src="gsap.min.js"></script>
+<style>
+*{margin:0}body{background:#081425}#film{width:1280px;height:720px;position:relative;overflow:hidden}
+video,#veil{position:absolute;inset:0;width:100%;height:100%}#veil{background:#081425;opacity:0}
+#credit{position:absolute;bottom:62px;left:66px;color:#ffecd1;text-shadow:0 2px 10px #081425}
+#mark{color:#ffb455;letter-spacing:5px;font:700 16px "DejaVu Sans"}
+#title{font:normal 68px "Liberation Serif";margin-top:6px}
+</style></head><body>
+<div id="film" data-composition-id="gate" data-width="1280" data-height="720" data-duration="12" data-fps="24" data-start="0">
+<video muted playsinline id="shot" data-start="0" data-duration="12" data-track-index="0" src="scene.mp4"></video>
+<audio id="foley" data-start="0" data-duration="12" data-track-index="1" src="gate.wav" data-volume="1"></audio>
+<div id="credit" class="clip" data-start="0" data-duration="3.95" data-track-index="2"><div id="mark">A MARATHA FORT TALE</div><div id="title">The Night Watch</div></div>
+<div id="veil"></div></div>
+<script>
+const tl=gsap.timeline({paused:true})
+tl.fromTo('#veil',{opacity:1},{opacity:0,duration:.5,ease:'sine.out'},0)
+.from('#mark',{opacity:0,y:10,duration:.64,ease:'power2.out'},.4)
+.from('#title',{opacity:0,y:16,duration:.75,ease:'power2.out'},.52)
+.to('#credit',{opacity:0,duration:.48,ease:'sine.in'},3.15)
+.to('#veil',{opacity:1,duration:.66,ease:'sine.in'},11.34)
+window.__timelines={gate:tl}
+</script></body></html>

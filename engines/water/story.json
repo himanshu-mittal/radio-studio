@@ -1,0 +1,24 @@
+{
+ "title":"The Missing Drop",
+ "audience":"Children aged five",
+ "age":5,
+ "purpose":"Explain the water cycle through a mystery that a child can retell.",
+ "objective":"The child can tell how water from a wet leaf can travel through the air and come back as rain. They can predict what sunshine might do to the next drop.",
+ "inquiry":"Where did the drop go, and could water come back?",
+ "sources":[
+ {"id":"play","title":"IB Primary Years Programme · The learner","url":"https://ibo.org/programmes/primary-years-programme/curriculum/the-learner/","use":"Play and inquiry for ages 3–6. Invite pointing, waiting and acting out the rain."},
+ {"id":"cycle","title":"IB Environmental systems and societies guide · 4.1.1 and 4.1.4","url":"https://ibo.org/globalassets/new-structure/university-admission/pdfs/subject-guides/environmental-systems-societies-guide.pdf#page=69","use":"Sunlight and gravity drive water movement. Evaporation, condensation, precipitation, surface runoff and streamflow."},
+ {"id":"change","title":"IB Marine science guide · 4.2.1–4.2.3","url":"https://ibo.org/globalassets/new-structure/university-admission/pdfs/subject-guides/marine-science-guide-sbs-first-assessment-2026.pdf#page=52","use":"Water can change between liquid and gas. Follow one possible path through the cycle."}],
+ "scope":"Original story and play prompts. IB early-years teaching guidance and IB science references for the writer. No claim that this script or an age-five syllabus is issued by IB. Time passes faster in this story than in nature. The same water need not return to the same leaf.",
+ "beats":[
+ {"id":"listen","intent":"Enter the familiar world of flowing water.","say":"Listen closely. Can you hear the little stream in the jungle?","pause":1.6,"refs":["play"]},
+ {"id":"find","intent":"Locate one drop that The child can track.","say":"There's a shiny drop on that leaf. Can you point to it?","pause":2.1,"refs":["play"]},
+ {"id":"vanish","intent":"Notice a change and make a prediction.","say":"The sun warms the leaf. After a while, the drop gets smaller... and smaller. Where did it go?","pause":2.8,"refs":["play","cycle"]},
+ {"id":"vapour","intent":"Explain that invisible water is still water.","say":"It's still water! It changed into water vapour. That's water in the air that we can't see. We call that evaporation.","pause":0.8,"refs":["cycle","change"]},
+ {"id":"cloud","intent":"Connect cooling to visible cloud droplets.","say":"As the air rises, it cools. Some of the water vapour turns back into tiny drops. Lots of tiny drops together make a cloud.","pause":0.9,"refs":["cycle","change"]},
+ {"id":"grow","intent":"Answer why water can fall again.","say":"Inside the cloud, little drops bump into each other and join up. Now they're big enough to fall. Listen!","pause":1.2,"refs":["cycle","change"]},
+ {"id":"rain","intent":"Act out the rain and connect the sky to the leaf.","say":"Rain! Wiggle your fingers like falling rain. Pitter, patter, splash!","pause":1.7,"refs":["play","cycle"]},
+ {"id":"return","intent":"Trace two possible destinations of rain.","say":"Some rain flows downhill into our stream. And look! A new drop has landed on our leaf.","pause":0.9,"refs":["cycle"]},
+ {"id":"predict","intent":"Use the opening mystery to check understanding.","say":"Here comes the sun again. What might happen to this drop?","pause":3.4,"refs":["play","cycle"]},
+ {"id":"loop","intent":"Name the cycle only after experiencing it.","say":"It can turn into vapour, make tiny drops in a cloud, and fall as rain again. Round and round. That's the water cycle!","pause":1.6,"refs":["cycle","change"]}]
+}

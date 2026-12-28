@@ -1,0 +1,217 @@
+[
+  {
+    "id": "listen",
+    "first": 0,
+    "last": 151,
+    "lines": [
+      [
+        0.44,
+        1.86,
+        "Listen closely."
+      ],
+      [
+        2.2,
+        4.56,
+        "Can you hear the little stream in the jungle?"
+      ]
+    ]
+  },
+  {
+    "id": "find",
+    "first": 152,
+    "last": 313,
+    "lines": [
+      [
+        6.77,
+        9.13,
+        "There's a shiny drop on that leaf."
+      ],
+      [
+        9.45,
+        10.82,
+        "Can you point to it?"
+      ]
+    ]
+  },
+  {
+    "id": "vanish",
+    "first": 314,
+    "last": 586,
+    "lines": [
+      [
+        13.52,
+        15.37,
+        "The sun warms the leaf."
+      ],
+      [
+        15.7,
+        18.43,
+        "After a while, the drop gets smaller..."
+      ],
+      [
+        18.79,
+        19.84,
+        "and smaller."
+      ],
+      [
+        20.2,
+        21.47,
+        "Where did it go?"
+      ]
+    ]
+  },
+  {
+    "id": "vapour",
+    "first": 587,
+    "last": 835,
+    "lines": [
+      [
+        24.9,
+        26.18,
+        "It's still water!"
+      ],
+      [
+        26.54,
+        28.49,
+        "It changed into water vapour."
+      ],
+      [
+        28.83,
+        31.53,
+        "That's water in the air that we can't see."
+      ],
+      [
+        31.87,
+        33.87,
+        "We call that evaporation."
+      ]
+    ]
+  },
+  {
+    "id": "cloud",
+    "first": 836,
+    "last": 1100,
+    "lines": [
+      [
+        35.27,
+        37.87,
+        "As the air rises, it cools."
+      ],
+      [
+        38.2,
+        41.43,
+        "Some of the water vapour turns back into tiny drops."
+      ],
+      [
+        41.78,
+        44.76,
+        "Lots of tiny drops together make a cloud."
+      ]
+    ]
+  },
+  {
+    "id": "grow",
+    "first": 1101,
+    "last": 1329,
+    "lines": [
+      [
+        46.31,
+        50.36,
+        "Inside the cloud, little drops bump into each other and join up."
+      ],
+      [
+        50.7,
+        52.86,
+        "Now they're big enough to fall."
+      ],
+      [
+        53.2,
+        54.01,
+        "Listen!"
+      ]
+    ]
+  },
+  {
+    "id": "rain",
+    "first": 1330,
+    "last": 1540,
+    "lines": [
+      [
+        55.86,
+        56.62,
+        "Rain!"
+      ],
+      [
+        56.95,
+        59.66,
+        "Wiggle your fingers like falling rain."
+      ],
+      [
+        59.99,
+        62.34,
+        "Pitter, patter, splash!"
+      ]
+    ]
+  },
+  {
+    "id": "return",
+    "first": 1541,
+    "last": 1752,
+    "lines": [
+      [
+        64.65,
+        67.67,
+        "Some rain flows downhill into our stream."
+      ],
+      [
+        67.99,
+        68.84,
+        "And look!"
+      ],
+      [
+        69.2,
+        71.93,
+        "A new drop has landed on our leaf."
+      ]
+    ]
+  },
+  {
+    "id": "predict",
+    "first": 1753,
+    "last": 1964,
+    "lines": [
+      [
+        73.48,
+        75.46,
+        "Here comes the sun again."
+      ],
+      [
+        75.78,
+        78.28,
+        "What might happen to this drop?"
+      ]
+    ]
+  },
+  {
+    "id": "loop",
+    "first": 1965,
+    "last": 2236,
+    "lines": [
+      [
+        82.31,
+        87.73,
+        "It can turn into vapour, make tiny drops in a cloud, and fall as rain again."
+      ],
+      [
+        88.08,
+        89.4,
+        "Round and round."
+      ],
+      [
+        89.74,
+        91.44,
+        "That's the water cycle!"
+      ]
+    ]
+  }
+]

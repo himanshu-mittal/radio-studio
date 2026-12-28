@@ -1,0 +1,2 @@
+set -e
+ffmpeg -loglevel error -y -framerate 24 -i frames/%04d.jpg -i forest.wav -vf "scale=in_range=pc:out_range=tv:out_color_matrix=bt709,format=yuv420p" -c:v libx264 -threads 4 -preset medium -crf 15 -colorspace bt709 -color_primaries bt709 -color_trc bt709 -af "atrim=0:10,highpass=f=50,loudnorm=I=-19:TP=-2:LRA=9,afade=t=in:d=0.35,afade=t=out:st=9.1:d=0.9" -ar 48000 -c:a aac -b:a 192k -movflags +faststart -t 10 Understory.mp4

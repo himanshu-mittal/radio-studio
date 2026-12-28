@@ -1,0 +1,4 @@
+mcp==1.30.0
+piper-tts==1.9.2
+Pillow==13.0.0
+numpy>=1.26,<3

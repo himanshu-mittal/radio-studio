@@ -1,0 +1,2 @@
+# The Missing Drop
+The viewer is five. His puzzle is what happens when a wet leaf dries. Let him point to the drop, guess, play rain and predict the ending. Each return to the leaf answers one question. Keep the air clear during evaporation. The final drop is new. The lesson follows one possible path, without claiming a particular cloud will rain over its source. English, realistic 3D jungle, child-height observation. Source and script are in story.json.
