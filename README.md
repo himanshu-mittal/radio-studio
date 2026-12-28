@@ -2,6 +2,8 @@
 
 ![A low camera glides over a forest stream](films/stream.jpg)
 
+[Watch the 10-second forest demo](https://github.com/himanshu-mittal/radio-studio/raw/refs/heads/main/films/understory.mp4) · [Download Radio Studio](https://github.com/himanshu-mittal/radio-studio/archive/refs/heads/main.zip)
+
 Radio Studio is a Codex skill and local MCP server for making short films. Start with the audience and a story. Decide what viewers need to see in each shot. Then choose the renderer.
 
 The forest example uses a Three.js camera path, ModernGL water and CC0 scans. Explore the [scene and asset credits](engines/forest/README.md), [water cycle story](engines/water/story.json) and [shot list](engines/water/shots.json).
