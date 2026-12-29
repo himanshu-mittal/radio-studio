@@ -60,7 +60,7 @@ def run():
         ap.add_argument(name,type=Path)
     args=ap.parse_args()
     secs=float(subprocess.check_output(['ffprobe','-v','error','-select_streams','v:0',
-        '-show_entries','stream=duration','-of','csv=p=0',str(args.movie)]))
+        '-show_entries','stream=duration','-of','default=nw=1:nk=1',str(args.movie)]))
     script=' '.join(b.get('say','') for b in json.loads(args.story.read_text())['beats'])
     issues=transcript(args.subtitles.read_text(),script,secs)
     actions=[motion(args.movie,b,secs) for b in json.loads(args.actions.read_text())]
