@@ -22,3 +22,5 @@ For Hindi business Shorts read ../hindi-business-shorts/SKILL.md and its release
 ## Durable knowledge
 
 Maintain reusable recipes and factual observations in references/ and engine sources. Retain user preferences only at their requested scope. When adding a technique, record what was tested, dependency versions, evidence, known limitations and an original reproducible example. Update tests.py and the release archive when the rules change. Do not save secrets, account links, private prompts or transient access URLs.
+
+For cinematic character work and CPU simulation, follow [Blender realism](../blender-realism/SKILL.md) after saving the story.
