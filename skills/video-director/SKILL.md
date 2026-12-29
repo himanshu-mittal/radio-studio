@@ -9,6 +9,8 @@ The bundle root is two directories above this file's directory. In the original 
 
 ## Direct the project
 
+For Hindi business Shorts read ../hindi-business-shorts/SKILL.md and its release standard before drafting.
+
 1. Read the current brief, supplied material and constraints. Identify subject, purpose, audience, age, learning objective, aspect ratio, timing, dialogue, language, visual treatment and delivery. Resolve explicit requests first. Ask only about missing decisions that materially change the output. Use the user's language. For a sample use 16:9, 24 fps and about 10–12 seconds when unspecified.
 2. Read references/writing.md first and references/learning.md for teaching. Start the project folder. Research, write, review and save story.json before choosing any tools or shots. Use write_story for a draft or writing brief. Have the agent author missing material. Submit the reviewed story to direct_story. Read references/direction.md and references/tools.md. Read references/learning.md for any teaching goal, even with a cinematic environment. For a realistic request read references/realism.md. Treat the rule-based route as a recommendation. Preserve explicit exclusions and engine, aesthetic and dimensional choices. Separate a scene's subject from its visual style. Reconcile conflicting instructions with the user if necessary.
 3. Inspect references by examining actual frames when possible. Separate what the footage shows from what a creator claims. Learn transferable methods. Design new characters, locations, camera paths and events. Never copy a protected film sequence or import outside clips as your own work. Record source and license for every external asset. Do not embed private school material in exports.

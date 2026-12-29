@@ -1,0 +1,92 @@
+[
+  {
+    "id": "lunch",
+    "split": "dev",
+    "input": {
+      "script": "दोपहर के एक बजे। मीना की दुकान पर बीस लोग आए। बिल बने सिर्फ़ बारह। बाकी आठ? वो घड़ी देखते रहे और फिर चले गए। अब बताइए, मीना को दाम घटाने चाहिए या इंतज़ार?",
+      "plot": "one line for prepaid and new orders"
+    },
+    "gold": {
+      "numbers": "20 visitors, 12 bills then 18 of 20",
+      "required_visual": "clock, ticket, two windows",
+      "avoid": "No claim of profit"
+    },
+    "ref": "cafe",
+    "scope": "excerpt"
+  },
+  {
+    "id": "florist",
+    "split": "dev",
+    "input": {
+      "script": "दस गुलदस्ते, दो सौ रुपये का एक। दो हज़ार आए। चौदह सौ फूलों में गए और तीन सौ डिलीवरी में। बाकी खर्चों से पहले बचे कितने? तीन सौ।",
+      "plot": "free delivery"
+    },
+    "gold": {
+      "numbers": "10 bouquets at 200, inputs 140 each, 300 delivery, before overhead 300",
+      "required_visual": "ribbon, receipt, scooter",
+      "avoid": "Revenue is not profit"
+    },
+    "ref": "cookie",
+    "scope": "excerpt"
+  },
+  {
+    "id": "fruit",
+    "split": "dev",
+    "input": {
+      "script": "सुबह तीस किलो आम थे। चौबीस किलो बिके। चार खराब निकले और दो किलो चखाने में गए। टोकरी खाली थी, पर तीस किलो बिके नहीं थे।",
+      "plot": "empty basket mistaken for sales"
+    },
+    "gold": {
+      "numbers": "30 kg received, 24 sold, 4 spoiled, 2 samples",
+      "required_visual": "scale and crates",
+      "avoid": "mass balance must close"
+    },
+    "ref": "diya",
+    "scope": "excerpt"
+  },
+  {
+    "id": "potter",
+    "split": "dev",
+    "input": {
+      "script": "सौ कप बनाने में आठ सौ रुपये लगे। बीस टूट गए। अब बेचने लायक बचे अस्सी। तो एक अच्छे कप की लागत आठ नहीं, दस रुपये हुई।",
+      "plot": "ignoring breakage"
+    },
+    "gold": {
+      "numbers": "100 formed, 80 good, batch cost 800, 10 per good cup",
+      "required_visual": "kiln and cracked cups",
+      "avoid": "not eight per sold unit"
+    },
+    "ref": "diya",
+    "scope": "excerpt"
+  },
+  {
+    "id": "tea",
+    "split": "reserved",
+    "input": {
+      "script": "सौ चाय, दस रुपये की एक। गल्ले में छह सौ। चार सौ कहाँ गए? ज़रा फ़ोन देखिए। चार सौ का भुगतान ऑनलाइन आया था।",
+      "plot": "missing digital receipts"
+    },
+    "gold": {
+      "numbers": "100 at 10, 600 cash and 400 UPI",
+      "required_visual": "cups, QR stand, cash tray",
+      "avoid": "no fake or scannable QR"
+    },
+    "ref": "cookie",
+    "scope": "excerpt"
+  },
+  {
+    "id": "rental",
+    "split": "reserved",
+    "input": {
+      "script": "सौ कुर्सियाँ थीं। पच्चीस अभी शादी से वापस नहीं आई थीं। तो आज दे कितनी सकते थे? पचहत्तर। अस्सी का वादा कैसे करते?",
+      "plot": "return lag"
+    },
+    "gold": {
+      "numbers": "100 owned, 25 at previous site, 75 available",
+      "required_visual": "truck and chair stacks",
+      "avoid": "never promise unavailable stock"
+    },
+    "ref": "cafe",
+    "scope": "excerpt"
+  }
+]

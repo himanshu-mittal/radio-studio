@@ -1,0 +1,230 @@
+[
+  {
+    "id": "lunch",
+    "split": "dev",
+    "input": {
+      "audience": "Hindi-speaking owner operators",
+      "setting": "दोपहर की लाइन",
+      "exclude": [
+        "generic success advice",
+        "guaranteed growth"
+      ]
+    },
+    "gold": {
+      "hook": "दुकान भरी है, आठ लोग बिना खाए क्यों गए?",
+      "observable": "clock, ticket, two windows",
+      "decision": "mark exits beside each receipt"
+    },
+    "reject": "बिज़नेस में कामयाबी के पाँच राज़",
+    "ref": "cafe"
+  },
+  {
+    "id": "florist",
+    "split": "dev",
+    "input": {
+      "audience": "Hindi-speaking owner operators",
+      "setting": "बिके हुए फूल",
+      "exclude": [
+        "generic success advice",
+        "guaranteed growth"
+      ]
+    },
+    "gold": {
+      "hook": "सारे गुलदस्ते बिक गए, फिर भी गल्ले में कम क्यों बचा?",
+      "observable": "ribbon, receipt, scooter",
+      "decision": "split delivery and material costs"
+    },
+    "reject": "बिज़नेस में कामयाबी के पाँच राज़",
+    "ref": "cookie"
+  },
+  {
+    "id": "repairs",
+    "split": "dev",
+    "input": {
+      "audience": "Hindi-speaking owner operators",
+      "setting": "साइकिल मरम्मत",
+      "exclude": [
+        "generic success advice",
+        "guaranteed growth"
+      ]
+    },
+    "gold": {
+      "hook": "पंक्चर पाँच मिनट का, इंतज़ार आधे घंटे का क्यों?",
+      "observable": "number tags, bell",
+      "decision": "record actual arrival to pickup times"
+    },
+    "reject": "बिज़नेस में कामयाबी के पाँच राज़",
+    "ref": "cafe"
+  },
+  {
+    "id": "tailor",
+    "split": "dev",
+    "input": {
+      "audience": "Hindi-speaking owner operators",
+      "setting": "नाप की गलती",
+      "exclude": [
+        "generic success advice",
+        "guaranteed growth"
+      ]
+    },
+    "gold": {
+      "hook": "एक ही ग्राहक की दो कमीज़ें अलग क्यों निकलीं?",
+      "observable": "two slips, tape",
+      "decision": "confirm date and version before cutting"
+    },
+    "reject": "बिज़नेस में कामयाबी के पाँच राज़",
+    "ref": "tiffin"
+  },
+  {
+    "id": "fruit",
+    "split": "dev",
+    "input": {
+      "audience": "Hindi-speaking owner operators",
+      "setting": "फल की दुकान",
+      "exclude": [
+        "generic success advice",
+        "guaranteed growth"
+      ]
+    },
+    "gold": {
+      "hook": "शाम तक टोकरी खाली, फिर भी छह किलो कहाँ गए?",
+      "observable": "scale and crates",
+      "decision": "weigh samples and spoilage"
+    },
+    "reject": "बिज़नेस में कामयाबी के पाँच राज़",
+    "ref": "diya"
+  },
+  {
+    "id": "print",
+    "split": "dev",
+    "input": {
+      "audience": "Hindi-speaking owner operators",
+      "setting": "स्कूल प्रिंटिंग",
+      "exclude": [
+        "generic success advice",
+        "guaranteed growth"
+      ]
+    },
+    "gold": {
+      "hook": "पचास पन्नों के पैसे मिले, कागज़ सत्तर क्यों लगे?",
+      "observable": "proof, stack, red stamp",
+      "decision": "approve one proof before the batch"
+    },
+    "reject": "बिज़नेस में कामयाबी के पाँच राज़",
+    "ref": "pickle"
+  },
+  {
+    "id": "salon",
+    "split": "dev",
+    "input": {
+      "audience": "Hindi-speaking owner operators",
+      "setting": "बुकिंग",
+      "exclude": [
+        "generic success advice",
+        "guaranteed growth"
+      ]
+    },
+    "gold": {
+      "hook": "शनिवार की डायरी भरी है, कुर्सियाँ खाली क्यों हैं?",
+      "observable": "chair and appointment book",
+      "decision": "track arrivals and offer a waitlist"
+    },
+    "reject": "बिज़नेस में कामयाबी के पाँच राज़",
+    "ref": "tiffin"
+  },
+  {
+    "id": "potter",
+    "split": "dev",
+    "input": {
+      "audience": "Hindi-speaking owner operators",
+      "setting": "मिट्टी के कप",
+      "exclude": [
+        "generic success advice",
+        "guaranteed growth"
+      ]
+    },
+    "gold": {
+      "hook": "कप महँगा बिका, फिर भी एक सही कप की लागत कितनी थी?",
+      "observable": "kiln and cracked cups",
+      "decision": "divide same batch cost by saleable units"
+    },
+    "reject": "बिज़नेस में कामयाबी के पाँच राज़",
+    "ref": "diya"
+  },
+  {
+    "id": "laundry",
+    "split": "reserved",
+    "input": {
+      "audience": "Hindi-speaking owner operators",
+      "setting": "धुलाई",
+      "exclude": [
+        "generic success advice",
+        "guaranteed growth"
+      ]
+    },
+    "gold": {
+      "hook": "कपड़े तैयार थे, ग्राहक खाली हाथ क्यों लौटा?",
+      "observable": "blue sacks, numbered tags",
+      "decision": "match token at collection"
+    },
+    "reject": "बिज़नेस में कामयाबी के पाँच राज़",
+    "ref": "tiffin"
+  },
+  {
+    "id": "tea",
+    "split": "reserved",
+    "input": {
+      "audience": "Hindi-speaking owner operators",
+      "setting": "चाय की रेहड़ी",
+      "exclude": [
+        "generic success advice",
+        "guaranteed growth"
+      ]
+    },
+    "gold": {
+      "hook": "सौ चाय बिकीं, नकद सिर्फ़ साठ की क्यों?",
+      "observable": "cups, QR stand, cash tray",
+      "decision": "reconcile payment types at closing"
+    },
+    "reject": "बिज़नेस में कामयाबी के पाँच राज़",
+    "ref": "cookie"
+  },
+  {
+    "id": "books",
+    "split": "reserved",
+    "input": {
+      "audience": "Hindi-speaking owner operators",
+      "setting": "किताब की दुकान",
+      "exclude": [
+        "generic success advice",
+        "guaranteed growth"
+      ]
+    },
+    "gold": {
+      "hook": "किताब शेल्फ़ पर थी, फिर ग्राहक ने खरीदी क्यों नहीं?",
+      "observable": "year on two covers",
+      "decision": "ask for edition before reserving"
+    },
+    "reject": "बिज़नेस में कामयाबी के पाँच राज़",
+    "ref": "pickle"
+  },
+  {
+    "id": "rental",
+    "split": "reserved",
+    "input": {
+      "audience": "Hindi-speaking owner operators",
+      "setting": "कुर्सी किराया",
+      "exclude": [
+        "generic success advice",
+        "guaranteed growth"
+      ]
+    },
+    "gold": {
+      "hook": "सौ कुर्सियाँ हैं, अस्सी का ऑर्डर क्यों ठुकराया?",
+      "observable": "truck and chair stacks",
+      "decision": "reserve only after return check"
+    },
+    "reject": "बिज़नेस में कामयाबी के पाँच राज़",
+    "ref": "cafe"
+  }
+]

@@ -8,6 +8,11 @@ Radio Studio is a Codex skill and local MCP server for making short films. Start
 
 The forest example uses a Three.js camera path, ModernGL water and CC0 scans. Explore the [scene and asset credits](engines/forest/README.md), [water cycle story](engines/water/story.json) and [shot list](engines/water/shots.json).
 
+## Hindi business Shorts in 1.4
+Use [the Hindi Shorts skill](skills/hindi-business-shorts/SKILL.md) with the video director. The shorts_standard MCP tool exposes the rubric and a blank review. [Performance checks](skills/hindi-business-shorts/references/performance.md) compare Hindi subtitles to the script and sample planned actions in the rendered movie. Run the checks locally with Python 3 and FFmpeg. A model review cannot authorize publication.
+
+For optional speech use a runtime OPENAI_API_KEY or the configured macOS helper. Run `python3 narration_test.py --check` for an offline setup check. Generation consumes API quota. Keep recordings, credentials and channel results outside the plugin.
+
 ## Quick start
 
 Use Linux x86-64 with Python 3.12, venv, Node 22+, npm, FFmpeg, Chromium and EGL with OpenGL 3.3. Review the installer before running it.

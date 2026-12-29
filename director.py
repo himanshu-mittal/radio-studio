@@ -82,6 +82,12 @@ def write_story(brief:str,age:int|None=None)->dict:
  return dict(stage='writing',brief=brief,age=age,next_step='Write the story for this audience first. Check primary sources for claims. Give each beat a purpose, words or action, and time for a response. Review the ending against the objective. Submit the finished story to direct_story.',fields=['title','age','audience','objective','sources [{id,url,use}]','beats [{id,intent,say or action,pause,refs}]'])
 
 @mcp.tool()
+def shorts_standard()->dict:
+ """Read the Hindi Shorts release rubric and blank evidence record. Does not evaluate or publish media."""
+ folder=ROOT/'skills/hindi-business-shorts'
+ return dict(standard=(folder/'references/release-standard.md').read_text(),review=json.loads((folder/'evals/review-template.json').read_text()))
+
+@mcp.tool()
 def direct_story(brief:str,story:dict,age:int|None=None,category:str='auto',dimension:str='auto',look:str='auto',engine:str='auto')->dict:
  """Check the written story and references, then choose a visual treatment. Source accuracy still requires editorial review."""
  age=age_for(brief,age) or story.get('age')
@@ -92,6 +98,8 @@ def direct_story(brief:str,story:dict,age:int|None=None,category:str='auto',dime
   category=next((k for k in ['nature','city','history','characters'] if contains(content.lower(),CUES[k])),'auto')
  p=_route(brief,age,category,dimension,look,engine)
  p.update(stage='directing',story=story,shots=[],recipe=None)
+ if re.search(r'(?i)\b(shorts?|reel|reels)\b|रील',brief) and re.search(r'(?i)hindi|हिंदी|हिन्दी|[ऀ-ॿ]',brief+content):
+  p['shorts_review']=shorts_standard()
  water=story==json.loads((WATER/'story.json').read_text())
  directions={};timing={}
  if water and p['category']=='nature' and p['dimension']=='3d' and p['look']=='realistic' and p['engine'] in ('auto','three.js','moderngl') and not re.search(r'\b(no|without|not) (three.js|moderngl)',brief.lower()):

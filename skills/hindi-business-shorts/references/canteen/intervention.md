@@ -1,0 +1,2 @@
+# Diagnostic insert • 45.60 to 55.95 • same speech
+For the customer arriving with number 17, finding lunch should take one exchange. Meena opens the second hatch. Its sign is attached by hand. The customer shows 17. Meena matches the packet, slides it across the sill, and waits until his hand supports it before letting go. The customer takes it away. The fixed narration is lines 5a–5c of lunch.txt beginning at “बगल वाली”. Keep the ticket and parcel forms distinct. Avoid changing the test words or ending.

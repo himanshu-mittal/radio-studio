@@ -13,6 +13,10 @@ def link(name):
  base=d.ROOT/'.studio-url'
  return (base.read_text().strip().rstrip('/')+'/' if base.exists() else '')+name
 @app.tool(annotations=read)
+def shorts_standard()->dict:
+ """Get the Hindi business Shorts release checks and an empty review."""
+ return d.shorts_standard()
+@app.tool(annotations=read)
 def studio_guide(section:Literal['writing','direction','learning','tools','realism'])->dict:
  """Get Radio Studio's writing, teaching, tool selection and cinematography guidance. Local production tools require a separate local session."""
  return dict(guide=(d.REF/(section+'.md')).read_text(),studio=link(''))

@@ -1,0 +1,182 @@
+[
+  {
+    "id": "lunch",
+    "split": "dev",
+    "input": {
+      "topic": "दोपहर की लाइन",
+      "fictional_facts": "20 visitors, 12 bills then 18 of 20"
+    },
+    "gold": {
+      "open": "दुकान भरी है, आठ लोग बिना खाए क्यों गए?",
+      "explanation": "one line for prepaid and new orders",
+      "close": "mark exits beside each receipt",
+      "avoid": "No claim of profit"
+    },
+    "ref": "cafe"
+  },
+  {
+    "id": "florist",
+    "split": "dev",
+    "input": {
+      "topic": "बिके हुए फूल",
+      "fictional_facts": "10 bouquets at 200, inputs 140 each, 300 delivery, before overhead 300"
+    },
+    "gold": {
+      "open": "सारे गुलदस्ते बिक गए, फिर भी गल्ले में कम क्यों बचा?",
+      "explanation": "free delivery",
+      "close": "split delivery and material costs",
+      "avoid": "Revenue is not profit"
+    },
+    "ref": "cookie"
+  },
+  {
+    "id": "repairs",
+    "split": "dev",
+    "input": {
+      "topic": "साइकिल मरम्मत",
+      "fictional_facts": "five waiting jobs, one mechanic"
+    },
+    "gold": {
+      "open": "पंक्चर पाँच मिनट का, इंतज़ार आधे घंटे का क्यों?",
+      "explanation": "mixing quick checks and full repairs",
+      "close": "record actual arrival to pickup times",
+      "avoid": "avoid promising a zero wait"
+    },
+    "ref": "cafe"
+  },
+  {
+    "id": "tailor",
+    "split": "dev",
+    "input": {
+      "topic": "नाप की गलती",
+      "fictional_facts": "two measurement slips with different dates"
+    },
+    "gold": {
+      "open": "एक ही ग्राहक की दो कमीज़ें अलग क्यों निकलीं?",
+      "explanation": "old slip used",
+      "close": "confirm date and version before cutting",
+      "avoid": "no blaming customer"
+    },
+    "ref": "tiffin"
+  },
+  {
+    "id": "fruit",
+    "split": "dev",
+    "input": {
+      "topic": "फल की दुकान",
+      "fictional_facts": "30 kg received, 24 sold, 4 spoiled, 2 samples"
+    },
+    "gold": {
+      "open": "शाम तक टोकरी खाली, फिर भी छह किलो कहाँ गए?",
+      "explanation": "empty basket mistaken for sales",
+      "close": "weigh samples and spoilage",
+      "avoid": "mass balance must close"
+    },
+    "ref": "diya"
+  },
+  {
+    "id": "print",
+    "split": "dev",
+    "input": {
+      "topic": "स्कूल प्रिंटिंग",
+      "fictional_facts": "50 good pages, 20 reprints"
+    },
+    "gold": {
+      "open": "पचास पन्नों के पैसे मिले, कागज़ सत्तर क्यों लगे?",
+      "explanation": "wrong page size",
+      "close": "approve one proof before the batch",
+      "avoid": "paper waste not total cost"
+    },
+    "ref": "pickle"
+  },
+  {
+    "id": "salon",
+    "split": "dev",
+    "input": {
+      "topic": "बुकिंग",
+      "fictional_facts": "10 bookings, 3 no shows, 7 arrivals"
+    },
+    "gold": {
+      "open": "शनिवार की डायरी भरी है, कुर्सियाँ खाली क्यों हैं?",
+      "explanation": "unconfirmed bookings",
+      "close": "track arrivals and offer a waitlist",
+      "avoid": "do not assume reminder caused a change"
+    },
+    "ref": "tiffin"
+  },
+  {
+    "id": "potter",
+    "split": "dev",
+    "input": {
+      "topic": "मिट्टी के कप",
+      "fictional_facts": "100 formed, 80 good, batch cost 800, 10 per good cup"
+    },
+    "gold": {
+      "open": "कप महँगा बिका, फिर भी एक सही कप की लागत कितनी थी?",
+      "explanation": "ignoring breakage",
+      "close": "divide same batch cost by saleable units",
+      "avoid": "not eight per sold unit"
+    },
+    "ref": "diya"
+  },
+  {
+    "id": "laundry",
+    "split": "reserved",
+    "input": {
+      "topic": "धुलाई",
+      "fictional_facts": "two blue bags, same name, two tickets"
+    },
+    "gold": {
+      "open": "कपड़े तैयार थे, ग्राहक खाली हाथ क्यों लौटा?",
+      "explanation": "ambiguous label",
+      "close": "match token at collection",
+      "avoid": "do not expose personal data"
+    },
+    "ref": "tiffin"
+  },
+  {
+    "id": "tea",
+    "split": "reserved",
+    "input": {
+      "topic": "चाय की रेहड़ी",
+      "fictional_facts": "100 at 10, 600 cash and 400 UPI"
+    },
+    "gold": {
+      "open": "सौ चाय बिकीं, नकद सिर्फ़ साठ की क्यों?",
+      "explanation": "missing digital receipts",
+      "close": "reconcile payment types at closing",
+      "avoid": "no fake or scannable QR"
+    },
+    "ref": "cookie"
+  },
+  {
+    "id": "books",
+    "split": "reserved",
+    "input": {
+      "topic": "किताब की दुकान",
+      "fictional_facts": "two editions, one required by school"
+    },
+    "gold": {
+      "open": "किताब शेल्फ़ पर थी, फिर ग्राहक ने खरीदी क्यों नहीं?",
+      "explanation": "different edition",
+      "close": "ask for edition before reserving",
+      "avoid": "one incident not a trend"
+    },
+    "ref": "pickle"
+  },
+  {
+    "id": "rental",
+    "split": "reserved",
+    "input": {
+      "topic": "कुर्सी किराया",
+      "fictional_facts": "100 owned, 25 at previous site, 75 available"
+    },
+    "gold": {
+      "open": "सौ कुर्सियाँ हैं, अस्सी का ऑर्डर क्यों ठुकराया?",
+      "explanation": "return lag",
+      "close": "reserve only after return check",
+      "avoid": "never promise unavailable stock"
+    },
+    "ref": "cafe"
+  }
+]

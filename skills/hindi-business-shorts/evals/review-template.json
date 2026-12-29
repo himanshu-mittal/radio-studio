@@ -1,0 +1,41 @@
+{
+  "opening": {
+    "rating": null,
+    "evidence": ""
+  },
+  "setback": {
+    "rating": null,
+    "evidence": ""
+  },
+  "turn": {
+    "rating": null,
+    "evidence": ""
+  },
+  "payoff": {
+    "rating": null,
+    "evidence": ""
+  },
+  "performance": {
+    "rating": null,
+    "evidence": ""
+  },
+  "continuity": {
+    "rating": null,
+    "evidence": ""
+  },
+  "sound": {
+    "rating": null,
+    "evidence": ""
+  },
+  "facts": {
+    "rating": null,
+    "evidence": ""
+  },
+  "heard_verbatim": false,
+  "numbers_checked": false,
+  "silent_review": false,
+  "native_listener": false,
+  "rights": false,
+  "owner_review": false,
+  "sha256": ""
+}
