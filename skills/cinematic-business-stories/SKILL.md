@@ -58,3 +58,5 @@ For an identity-transform PC2 cast using Blender Mesh Cache, save the scene firs
     blender -b scene.blend --python-exit-code 1 -P verify_pc2.py -- casts.json
 
 The manifest maps each actor object name to [first zero-based frame, last inclusive frame, vertex count]. The validator expects 1-based Blender timing, a PC2 sample starting at 0 with step 1, one cache per actor, no later deformation and visible actors during their clips. It checks portable paths, sample count, vertex count and evaluated start, midpoint and end poses. Small clips may have fewer than three distinct poses. Use the corresponding rig checks for other pipelines. Always inspect the final film for staging, gesture timing and walking.
+
+For character, lighting, camera and prop iteration, consult [Ten visual tests](references/ten-visual-tests.md). Compare the strongest and weakest shot in motion at phone size. Check seated focus independently of street focus. Preserve existing editorial and handoff rules.
