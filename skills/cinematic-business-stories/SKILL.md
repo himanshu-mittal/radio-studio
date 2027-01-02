@@ -48,3 +48,13 @@ For vertical daily episodes, use 75–85 seconds under the existing 90-second ce
 8. Score acting, gait, physical interaction, architecture, lighting, colour and story separately. Nine means a convincing match at normal speed and close inspection with only minor polish remaining. A visible defect is a reason to repair and recheck the affected passage. Keep qualitative ratings separate from analytics. No guessed viewer reaction or invented retention data.
 
 Use separate texture scales for masonry, cloth and skin. Inspect a face at actual delivery size for patterned noise, especially during a slow turn. Check storefront lettering and railings for flicker on camera moves. Re-render the affected shots when texture competes with acting.
+
+### Acting and portable Blender scenes
+
+On a recognition beat, test a short gaze shift first, then the head, upper body and finally a cheek lift and asymmetric smile. Vary the delays according to intent. Check the transition in order, including the blink. For walking, vary arm swing and trunk lean independently across the cast while retaining the stance constraint. Build a continuous sleeve over the shoulder, wrap collar panels to the chest and inspect both sides under the shot light. Keep the storytelling hand in frame throughout a gesture. If focus changes accidentally, measure depth on the actor instead of the frame centre.
+
+For an identity-transform PC2 cast using Blender Mesh Cache, save the scene first, point modifiers at the packaged cache folder with relative paths and reopen a freshly extracted copy. Run the included validator from this skill directory with the actual paths for your scene and manifest.
+
+    blender -b scene.blend --python-exit-code 1 -P verify_pc2.py -- casts.json
+
+The manifest maps each actor object name to [first zero-based frame, last inclusive frame, vertex count]. The validator expects 1-based Blender timing, a PC2 sample starting at 0 with step 1, one cache per actor, no later deformation and visible actors during their clips. It checks portable paths, sample count, vertex count and evaluated start, midpoint and end poses. Small clips may have fewer than three distinct poses. Use the corresponding rig checks for other pipelines. Always inspect the final film for staging, gesture timing and walking.
