@@ -25,3 +25,30 @@ Three references, two partial screen captures that loop and three disjoint suppl
 ## Pilot diagnosis
 Measurements in measurements.json use RGB scaled to 180 pixels wide at 4 fps. Per-pixel HSV medians as integer percentages. Change is median percentage of pixels differing by more than 25 in any channel every quarter second, grouped top to bottom. Diya data use only the final excerpt. Edges, captions, compression and camera moves count. Do not grade beauty by these numbers.
 The pilot has median saturation 49 versus café 25, pickle 38 and night 35. Its top third changes 10% versus 4.4% and 7.1% in the daylight captures, while its center changes 6.6% versus 8.2% and 13.7%. In this edit the sign moves with the repeated camera push, yet the seller does little. The whole frame competes for attention. At 45.6–49 the striped canopy and jars are just as emphatic as the action. At 50.2 isolated props replace a person making a decision. Opening and body use nearly the same scale. The ledger says ate while the story measures collection. Fix that wording in a final master. Review an entire film independently of its best still.
+
+## Shop geography and performance
+
+Study of the supplied 21-second jewellery recording, in recording time. Ignore player controls and the apparent restart. Around 7.4–12.8 the striped awning frames the shop and the highlighted ₹99 earrings establish demand. At 12.8 the cut inside changes the question to what the owner keeps. The quieter wall leaves room for a receipt. Costs accumulate in sync, ₹40 + ₹12 + ₹47 = ₹99. The zero-profit stamp and falling arms land together. Around 18 seconds the receipt gives way to a thought and a raised finger. The clip stops before a proven solution. Borrow the visual logic only. Customer entry and oblique angles are additional channel direction.
+
+After saving the story, sketch a floor plan and a timed shot list in shots.md. For each cut name the narration cue, viewpoint, what the viewer discovers, actor path, prop state and exit pose. Compare with the previous release. Vary where the camera starts and whose eyes lead. Reuse the HyperFrames rig and timing code, build fresh views.
+
+For a walk-in shop, establish the problem from the street with a visible product or sign. Animate a specific shopper noticing it, turning and crossing the doorway. Cut on the step to an independently drawn interior wide or reverse angle. Match outfit, foot, direction and carried object. Use door jamb occlusion and a planted foot, no teleport or duplicate. Show the seller in context, then let a customer viewpoint or over-shoulder reveal the mismatch. Isolate the physical evidence, show the owner's hands making the fix, and return to the original situation for a visible improved outcome. Keep an insert readable through the relevant spoken phrase. For a delivery or solo story follow the parcel or task through its real locations instead. Never add an irrelevant crowd.
+
+Review a muted contact sheet and play each transition at normal speed without captions. Can you locate the shop, trace the action inside, point to the evidence and explain the fix? A zoom, new label, arm wave or expression within the same drawing counts as the same setup. Check for a genuine change of viewpoint even when the pixel check is quiet. Record timestamps and repairs in review.md.
+
+## Complete four-part jewellery study
+
+Use recording-relative times. All four uploads form one story. Picture repeats across file edges while the narration continues, sometimes mid-word. Ignore the phone controls. The early price idea is a hypothesis, not the ending.
+
+| Clip and seconds | What changes | Directing lesson |
+|---|---|---|
+| 1, 2–18 | The bestselling item leaves nothing after the listed costs. The owner lowers her arms as the receipt fills. | Put a contradiction inside the opening situation. Give the number a physical consequence. |
+| 2, 1–10 | A calendar compresses a week. The price changes, people disperse outside and a second product also slows. | Return to the same façade to reveal a difference. Movement communicates demand, never an audited order count. |
+| 2, 10–21 | A puzzled close-up gives way to a dark room and a scrolling order list. Highlights narrow 300 buyers to 90 add-on buyers. | Pause on the question, then shift attention from face to evidence. Use one accent colour to guide the eye. |
+| 3, 0–12 | Recognition, a literal door, then two adjacent shops comparing the idea to an optician's eye test. | Make the mechanism visible before naming it. Use an analogy only if it saves explanation. |
+| 3, 12–18 and 4, 0–9 | The owner restores the old price, films a pairing, then shows it in a customer chat. The door returns as a visual metaphor. | Show how someone implements the fix, including the customer's response. A phone insert can carry dialogue silently. |
+| 4, 9–24 | The count rises from 90 to 130. A smiling close-up and familiar wide finish the lesson before the follow request. | Resolve the original question and hold the result before any invitation. |
+
+One female storyteller is audible throughout, including the quoted offer. No distinct customer voice is needed. Listen for a breath before the setback, a softer question, clean separation of amounts and a brighter realisation. Keep pauses around the discovery even on brisk reads. Do not infer the voice model. Flat frontal drawings do much of the work. Plum awning, pink counter and green outfit orient the viewer. The dark evidence scene changes the visual hierarchy. The exterior shows foot traffic and door action, not a continuous tracking shot into the store.
+
+Keep the channel's one-problem brief. Skip an invented failed fix. A clue can supply the surprise. Treat all example totals as fictional. The listed ₹99 costs equal the price, so describe a break-even entry item unless below-cost selling is established. The later 130 is a count. Without the later buyer total it cannot prove a better conversion rate, incremental profit or causality.

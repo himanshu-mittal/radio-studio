@@ -54,6 +54,32 @@ def motion(path, beat, duration):
     return dict(action=beat['action'],window=[start,stop],peak_change=round(max(distances),4),
                 inspect_static=max(distances)<.025)
 
+def framing(path):
+    # Sample the middle of the filmed space, leaving out titles and subtitles.
+    # Use areas, not edges, so that slight movement doesn't look like a cut.
+    raw = subprocess.check_output(['ffmpeg','-v','error','-i',str(path),'-an',
+        '-vf','fps=2,crop=iw:ih*0.48:0:ih*0.23,scale=12:12:flags=area,format=rgb24',
+        '-f','rawvideo','-'])
+    frames = [raw[i:i+432] for i in range(0,len(raw),432)]
+    if not frames:
+        return {'advisory':['No visual samples available']}
+    def changed(a,b):
+        return sum(max(abs(a[j]-b[j]) for j in range(i,i+3))>30
+                   for i in range(0,432,3))/144
+    # Group by a fixed representative, so a slow drift cannot chain shots.
+    groups=[]
+    for i,f in enumerate(frames):
+        match=next((g for g in groups if changed(g[0],f)<.30),None)
+        if match is None:
+            match=[f,[]]
+            groups.append(match)
+        match[1].append(i)
+    largest=max(groups,key=lambda g:len(g[1]))[1]
+    share=len(largest)/len(frames)
+    return dict(samples=len(frames),dominant_fraction=round(share,3),
+        inspect_seconds=[i/2+.25 for i in (largest[0],largest[len(largest)//2],largest[-1])],
+        advisory=['Check for repeated staging across story beats'] if share>.50 else [])
+
 def run():
     ap=argparse.ArgumentParser(description=__doc__)
     for name in ('movie','story','subtitles','actions'):
@@ -65,7 +91,7 @@ def run():
     issues=transcript(args.subtitles.read_text(),script,secs)
     actions=[motion(args.movie,b,secs) for b in json.loads(args.actions.read_text())]
     print(json.dumps(dict(sha256=hashlib.sha256(args.movie.read_bytes()).hexdigest(),
-        transcript_issues=issues,actions=actions),ensure_ascii=False,indent=2))
+        transcript_issues=issues,actions=actions,framing=framing(args.movie)),ensure_ascii=False,indent=2))
     return int(bool(issues) or not actions or any(a['inspect_static'] for a in actions))
 
 if __name__=='__main__':

@@ -38,3 +38,11 @@ When asked for a Shorts upload prompt, read references/youtube-upload.md and the
 
 ## Performance pass
 Use references/performance.md when directing, recording or revising. Run performance.py against the finished video, spoken script, timed Hindi VTT and action regions. Include both the result and the editorial findings with the local project.
+
+For each new Short follow the shop geography and performance review in references/visual-study.md. Save timed viewpoints in shots.md and review the framing advisory. Reuse animation code without repeating the previous counter composition.
+
+### Direct the discovery
+
+After story review use the complete four-part study in references/visual-study.md. In shots.md pair each important spoken cue with a visible change and its purpose. Include the question, the evidence that answers it, the owner doing the work and a comparable result. Vary the composition to suit the business. A matched return is useful when the viewer can spot what changed. A repeated background with new text alone is insufficient. Keep the reference's palette and props specific to that example.
+
+A single storyteller may carry the whole Short. Mark the moment to slow down, the exact amount to stress and where relief enters the read. Let chat replies be visible without forcing a new speaker. Check the final audio alone for a clear turn, then watch muted for the same discovery. Record both findings and times in review.md. Use the discovery checks in evals/rubric.md.

@@ -10,3 +10,11 @@ Give each criterion 0 absent or wrong, 1 partial, 2 clear with a time or quotati
 * Fixed script. Verbatim intelligible Hindi, believable emotion and phrasing, visual cause shown through props, captions timed to the thought, clean mobile mix and layout. Reject missing speech, clipped numbers, a mismatched action or a mechanical listener verdict. Evaluate the script as supplied. The short lunch audition counts bills. The full case counts meals collected. Never substitute one for the other. Excerpt visuals can extend the spoken clue only if they add no unsupported outcome.
 
 Log date, case ID, script revision, model, voice, instructions, file hash, listener, weakest timestamp and next change. Loudness match auditions. Compare one change at a time on two stories. If native listeners still hear a synthetic cadence, test a consenting human read. A custom voice requires provider access and recorded permission from the speaker covering this series. Never train or condition on the study clips. Keep source audio private. Disclose AI narration. Publication requires separate authorization.
+
+### Discovery checks for the finished cut
+Record observed times and pass, revise or inapplicable with a reason. These are editorial notes and do not change publishing authority.
+
+- Muted, locate the business, identify the clue, follow the owner's action and point to the changed result. Check continuous entry for a walk-in story or order flow for an online one.
+- Compare a wide, a reaction and an evidence view. State what each reveals. Inspect any dominant-frame warning for deliberate comparison versus recycled staging.
+- Listen without picture. Can you hear the question, distinguish the amounts and identify the moment the owner understands? Repair a flat read locally before speeding anything up.
+- Replay together. Evidence must be readable when named. Check that every result compares like periods and units. Require denominators for rates, costs for profit and evidence for causal claims.
